@@ -20,13 +20,19 @@ public class PruebaCuenta {
         Scanner entrada = new Scanner(System.in);
         
         Cuenta miCuenta = new Cuenta();
+        Cuenta miCuenta2 = new Cuenta();
+        
         
         System.out.println("El nombre inicial es:\n"+miCuenta.obtenerNombre());
         System.out.println("Introduce el nombre: ");
         String elNombre = entrada.nextLine();
+        System.out.println("Introduce el nombre: ");
+        String elNombre2 = entrada.nextLine();
         miCuenta.establecerNombre(elNombre);
+        miCuenta.establecerNombre(elNombre2);
         System.out.println("");
         System.out.println("El nombre del objeto miCuenta: "+miCuenta.obtenerNombre());
+        System.out.println("El nombre del objeto miCuenta2: "+miCuenta2.obtenerNombre());
     }
     
 }
