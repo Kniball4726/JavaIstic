@@ -12,16 +12,27 @@ public class PruebaCuenta {
         String elNombre = entrada.nextLine();
         System.out.println("Introduce el dni: ");
         String dni = entrada.nextLine();
-        System.out.println("Indique el cuil");
+        System.out.println("Indique el cuil: ");
         String cuil = entrada.nextLine();
         System.out.println("Indique primer deposito en pesos: ");
         Double depositoPesos = entrada.nextDouble();
         System.out.println("Indique primer deposito en dolares: ");
         Double depositoDolares = entrada.nextDouble();
         
-        Cuenta miCuenta = new Cuenta(elNombre,dni,cuil,depositoPesos,depositoDolares);
+        //Instancia de la clase cuenta
         
+        Cuenta miCuenta = new Cuenta();
+        
+        //Utilizar los metodos setters 
+        miCuenta.establecerNombre(elNombre);
+        miCuenta.establecerDni(dni);
+        miCuenta.establecerCuil(cuil);
+        miCuenta.depositaPesos(depositoPesos);
+        miCuenta.depositaDolares(depositoDolares);
+        
+        //Utilizacion del metodo que devuelve los datos cargados
         miCuenta.mostrarDatos();
+        
     }
     
 }
