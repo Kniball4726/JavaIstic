@@ -12,7 +12,7 @@ public class Cuenta {
     private Double cuentaPesos = 0.0;
     private Double cuentaDolares = 0.0;
     
-    //Constructores
+    /*Constructores 2 constructores, uno vacio para instanciar y utilizar solo con metodos y un constructor cargados con las variables
     public Cuenta(){
         
     }
@@ -23,9 +23,9 @@ public class Cuenta {
         this.cuil = cuil;
         this.cuentaPesos = cuentaPesos;
         this.cuentaDolares = cuentaDolares;
-    }
+    }*/
     
-    //Estos son metodos (comportamientos que puede tener una cuenta de banco)
+    //Estos son metodos getters y setters(comportamientos que puede tener una cuenta de banco)
        
     public void establecerNombre(String nombre){
         this.nombre = nombre;
@@ -88,12 +88,20 @@ public class Cuenta {
     }
     
     public void mostrarDatos(){
+        limpiarConsola();
         System.out.println("Nombre: "+this.nombre);
         System.out.println("Dni: "+this.dni);
         System.out.println("Cuil: "+this.cuil);
-        System.out.println("Saldo pesos: "+this.cuentaPesos);
-        System.out.println("Saldo dolares: "+this.cuentaDolares);
+        System.out.println("Saldo pesos: AR$ "+this.cuentaPesos);
+        System.out.println("Saldo dolares: U$D "+this.cuentaDolares);
     }
     
+
+    public void limpiarConsola() {
+        // Imprime 50 líneas en blanco para desplazar el texto viejo hacia arriba
+        for (int i = 0; i < 50; i++) {
+            System.out.println();
+        }
+    }
 
 }
