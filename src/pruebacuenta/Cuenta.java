@@ -12,6 +12,19 @@ public class Cuenta {
     private Double cuentaPesos = 0.0;
     private Double cuentaDolares = 0.0;
     
+    //Constructores
+    public Cuenta(){
+        
+    }
+    
+    public Cuenta(String nombre, String dni, String cuil, Double cuentaPesos, Double cuentaDolares){
+        this.nombre = nombre;
+        this.dni = dni;
+        this.cuil = cuil;
+        this.cuentaPesos = cuentaPesos;
+        this.cuentaDolares = cuentaDolares;
+    }
+    
     //Estos son metodos (comportamientos que puede tener una cuenta de banco)
        
     public void establecerNombre(String nombre){
@@ -27,6 +40,14 @@ public class Cuenta {
     
     public String obtenerDni(){
         return dni;
+    }
+    
+    public void establecerCuil(String cuil){
+        this.cuil = cuil;
+    }
+    
+    public String obtenerCuil(){
+        return cuil;
     }
     
     public void depositaPesos(Double pesos){
@@ -64,6 +85,14 @@ public class Cuenta {
             System.out.println("Cantidad no autorizada");
         }
      
+    }
+    
+    public void mostrarDatos(){
+        System.out.println("Nombre: "+this.nombre);
+        System.out.println("Dni: "+this.dni);
+        System.out.println("Cuil: "+this.cuil);
+        System.out.println("Saldo pesos: "+this.cuentaPesos);
+        System.out.println("Saldo dolares: "+this.cuentaDolares);
     }
     
 
